@@ -3,7 +3,7 @@
 ### programming, article & report writing , ... 
 
 ### recommended model: deepseek-v4.1-flash 
-### recommended ai provider : gapgpt.app 
+### recommended ai provider : gapgpt.ir 
 
 
 # Features : 
